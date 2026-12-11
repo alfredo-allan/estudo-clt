@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estudo CLT — simulados, glossário e caderno de erros</title>
+  <meta name="description" content="Plataforma de estudo da CLT com questões comentadas, glossário, fichas por tema e caderno de erros.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#inicio" aria-label="Início">
+      <span class="marca-selo">§</span>
+      <span class="marca-texto">Estudo <strong>CLT</strong></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#inicio" data-rota="inicio">Início</a>
+      <a href="#treino" data-rota="treino">Treino</a>
+      <a href="#simulado" data-rota="simulado">Simulado</a>
+      <a href="#erros" data-rota="erros">Caderno de erros <span class="badge" id="badgeErros" hidden></span></a>
+      <a href="#glossario" data-rota="glossario">Glossário</a>
+      <a href="#fichas" data-rota="fichas">Fichas</a>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="rodape">
+    <p>Material de estudo independente, organizado pelos temas da CLT. Questões e textos originais, baseados na legislação, súmulas do TST e decisões do STF — não reproduzem o livro <em>CLT Comentada</em> nem provas oficiais.</p>
+    <p>Conteúdo atualizado até dezembro de 2026. Confira sempre a lei vigente e o edital do seu exame.</p>
+  </footer>
+
+  <script src="data/questoes.js"></script>
+  <script src="data/glossario.js"></script>
+  <script src="data/temas.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
